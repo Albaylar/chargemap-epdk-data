@@ -1,4 +1,4 @@
-{"v": 1, "generatedAt": "2026-12-01T21:02:01+00:00", "source": "EPDK","stations":[
+{"v": 1, "generatedAt": "2026-12-03T02:14:11+00:00", "source": "EPDK","stations":[
 {"n":8,"a":"TŞOF Sivrihisar DC","m":"zes","o":"ZES DİJİTAL TİCARET ANONİM ŞİRKETİ","d":"Kurşunlu Mahallesi Ankara-eskişehir Yolu 134. Km Sivrihisar / ESKİŞEHİR","y":39.437496,"x":31.559413,"s":[["DC_CCS",180.0,4],["DC_CCS",720.0,8]]},
 {"n":9,"a":"BÜYÜKAĞA PETROL","m":"ovolt","o":"OVOLT ŞARJ TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Camikebir Mahallesi Atatürk Caddesi No:56 Kaymaklı Kasabası Merkez / NEVŞEHİR","y":38.463832,"x":34.751584,"s":[["AC_TYPE2",22.0,1]]},
 {"n":12,"a":"Akbatı AVM, Esenyurt","m":"eşarj","o":"EŞARJ ELEKTRİKLİ ARAÇLAR ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ","d":"Sanayi Mahallesi 1655 Sokağı No:6 Esenyurt / İSTANBUL","y":41.055676,"x":28.667032,"s":[["AC_TYPE2",22.0,3],["DC_CCS",120.0,6],["DC_CCS",50.0,1],["DC_CHADEMO",50.0,1]]},
@@ -12561,7 +12561,7 @@
 {"n":23140,"a":"Altınpark Sitesi Ortak","m":"solinved","o":"SOLİNVED GÜNEŞ VE BATARYA TEKNOLOJİLERİ \r\nANONİM ŞİRKETİ","d":"Mahmutbey Mahallesi 2534 Sokağı No:3 Bağcılar / İSTANBUL","y":41.05757,"x":28.821443,"s":[["AC_TYPE2",11.0,2]]},
 {"n":23141,"a":"Altınpark Sitesi Şarj","m":"solinved","o":"SOLİNVED GÜNEŞ VE BATARYA TEKNOLOJİLERİ \r\nANONİM ŞİRKETİ","d":"Mahmutbey Mahallesi 2534 Sokağı No:3 Bağcılar / İSTANBUL","y":41.05764,"x":28.821347,"s":[["AC_TYPE2",11.0,2]]},
 {"n":23142,"a":"SİVAS MEHMETPAŞA MÜHİM DC-1, DC-2","m":"beefull","o":"BEEFULL ENERJİ TEKNOLOJİLERİ ANONİM ŞİRKETİ","d":"Yüceyurt Mahallesi Hastane Sokağı No:27 Merkez / SİVAS","y":39.752366,"x":37.011863,"s":[["DC_CCS",80.0,4]]},
-{"n":23146,"a":"Anadolu 1919","m":"wat mobilite","o":"WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ","d":"M.akif Ersoy Mah Mahallesi 324.cadde Caddesi No:2/A Yenimahalle / ANKARA","y":39.9718,"x":32.77108,"s":[["AC_TYPE2",11.0,2],["DC_CCS",180.0,2]]},
+{"n":23146,"a":"Anadolu 1919","m":"wat mobilite","o":"WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ","d":"M.akif Ersoy Mah Mahallesi 324.cadde Caddesi No:2/A Yenimahalle / ANKARA","y":39.9718,"x":32.77108,"s":[["DC_CCS",180.0,2]]},
 {"n":23147,"a":"ASTORŞARJ ÖDEMİŞ ARKE AKARYAKIT","m":"ASTOR","o":"ASTOR ENERJİ ANONİM ŞİRKETİ","d":"Türkmen Mahallesi Ödemiş / İZMİR","y":38.221675,"x":27.93877,"s":[["DC_CCS",180.0,4]]},
 {"n":23148,"a":"Avend Voven Konutları","m":"oncharge","o":"KALYON ELECTRICAL VEHICLE ENERJİ YATIRIM ANONİM ŞİRKETİ","d":"Beytepe Mahallesi 5682 Sokağı No:2/3 Çankaya / ANKARA","y":39.841299,"x":32.708616,"s":[["AC_TYPE2",11.0,17]]},
 {"n":23149,"a":"Shell Mucur","m":"SHELL","o":"SHELL & TURCAS PETROL ANONİM ŞİRKETİ","d":"Yenice Mahallesi Duran Erdoğan Sokağı No:51 Mucur / KIRŞEHİR","y":39.0578,"x":34.4031,"s":[["DC_CCS",180.0,2]]},
@@ -13306,9 +13306,17 @@
 {"n":24466,"a":"Günışığı Sitesi","m":"Greenwatt","o":"GWESİ ELEKTRİKLİ ŞARJ İSTASYONLARI VE ENERJİ ANONİM ŞİRKETİ","d":"Haydar Bey Mahallesi Günışığı Sitesi Onikişubat / KAHRAMANMARAŞ","y":37.58332,"x":36.87168,"s":[["DC_CCS",180.0,2]]},
 {"n":24468,"a":"Kuyumcukent Sitesi","m":"Greenwatt","o":"GWESİ ELEKTRİKLİ ŞARJ İSTASYONLARI VE ENERJİ ANONİM ŞİRKETİ","d":"Yahya Kemal Mahallesi Dulkadiroğlu / KAHRAMANMARAŞ","y":37.57628,"x":36.97475,"s":[["DC_CCS",180.0,2]]},
 {"n":24469,"a":"Yalınkılıç Plaza Bağlıca","m":"NEVA ŞARJ","o":"NEVA İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ","d":"Yeni Bağlıca Mahallesi No:75 Etimesgut / ANKARA","y":39.898035,"x":32.646282,"s":[["DC_CCS",120.0,2]]},
+{"n":24470,"a":"CNS YAKUT-1","m":"CNS Solar ŞARJ","o":"CNS SOLAR TAAHHÜT ENERJİ ANONİM ŞİRKETİ","d":"Yakut Mahallesi Kocasinan / KAYSERİ","y":38.7442,"x":35.4979,"s":[["AC_TYPE2",11.0,4],["DC_CCS",100.0,2]]},
 {"n":24471,"a":"Veli Çavuş Konağı","m":"Greenwatt","o":"GWESİ ELEKTRİKLİ ŞARJ İSTASYONLARI VE ENERJİ ANONİM ŞİRKETİ","d":"Tavşantepe Mahallesi Onikişubat / KAHRAMANMARAŞ","y":37.59949,"x":36.89601,"s":[["DC_CCS",150.0,2]]},
 {"n":24473,"a":"OPET ERDEM PETROL (HURMA)","m":"ovolt","o":"OVOLT ŞARJ TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Hurma Mahallesi Konyaaltı / ANTALYA","y":36.856536,"x":30.606151,"s":[["DC_CCS",240.0,2]]},
 {"n":24474,"a":"OPET ERDEM PETROL ANTALYA (SAKARYA)","m":"ovolt","o":"OVOLT ŞARJ TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Kanal Mahallesi No:43 Kepez / ANTALYA","y":36.921467,"x":30.676183,"s":[["DC_CCS",240.0,2]]},
 {"n":24475,"a":"ASTORŞARJ BANDIRMA AKGÜN ELEKTRİK","m":"ASTOR","o":"ASTOR ENERJİ ANONİM ŞİRKETİ","d":"600 Evler Mahallesi 1356 Sokağı No:9 Bandırma / BALIKESİR","y":40.313248,"x":28.004497,"s":[["DC_CCS",120.0,2]]},
-{"n":24476,"a":"PO Bozüyük-Otosar Bursa Yönü","m":"5 şarj","o":"BORENCO ŞARJ TEKNOLOJİ YATIRIMLARI TİCARET ANONİM ŞİRKETİ","d":"Çarşı Mahallesi Çevre Yolu Caddesi No:25 Bozüyük / BİLECİK","y":39.957195,"x":30.016001,"s":[["DC_CCS",150.0,4]]}
+{"n":24476,"a":"PO Bozüyük-Otosar Bursa Yönü","m":"5 şarj","o":"BORENCO ŞARJ TEKNOLOJİ YATIRIMLARI TİCARET ANONİM ŞİRKETİ","d":"Çarşı Mahallesi Çevre Yolu Caddesi No:25 Bozüyük / BİLECİK","y":39.957195,"x":30.016001,"s":[["DC_CCS",150.0,4]]},
+{"n":24478,"a":"MAVİ ÇARŞI OPET","m":"ovolt","o":"OVOLT ŞARJ TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Aratol Bahçeli Mahallesi No:118 Merkez / AKSARAY","y":38.348455,"x":33.95797,"s":[["DC_CCS",240.0,2]]},
+{"n":24480,"a":"GREEN HİLL SİTESİ","m":"Sepaş Akıllı Çözümler Anonim Şirketi","o":"SEPAŞ AKILLI ÇÖZÜMLER ANONİM ŞİRKETİ","d":"Karadenizliler Mahallesi Altıncıoğlu Caddesi İzmit / KOCAELİ","y":40.783868,"x":29.977374,"s":[["AC_TYPE2",11.0,2]]},
+{"n":24496,"a":"ALYA GRANDİS","m":"efish","o":"ARTAŞ ENERJİ YATIRIMLARI SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Adnan Kahveci Mahallesi Esentepe Sokağı No:22/6 Beylikdüzü / İSTANBUL","y":40.998998,"x":28.634743,"s":[["DC_CCS",180.0,2]]},
+{"n":24499,"a":"DEDEMAN OTEL NEVŞEHİR","m":"MKS-ŞARJ","o":"MAKSEM ELEKTRO ŞARJ ANONİM ŞİRKETİ","d":"2000 Evler Mahallesi Zübeyde Hanım Caddesi Merkez / NEVŞEHİR","y":38.670571,"x":34.741175,"s":[["DC_CCS",240.0,2]]},
+{"n":24501,"a":"ASTORŞARJ FETHİYE JİVA BEACH RESORT","m":"ASTOR","o":"ASTOR ENERJİ ANONİM ŞİRKETİ","d":"Karagedik Mahallesi 1112 Sokağı No:14 Fethiye / MUĞLA","y":36.673757,"x":29.102753,"s":[["AC_TYPE2",22.0,2],["DC_CCS",180.0,2]]},
+{"n":24503,"a":"ASTORŞARJ AKÇADAĞ KINAY KARDEŞLER AKARYAKIT","m":"ASTOR","o":"ASTOR ENERJİ ANONİM ŞİRKETİ","d":"Aydınlar Mahallesi Akçadağ / MALATYA","y":38.35258,"x":38.04509,"s":[["DC_CCS",180.0,2]]},
+{"n":24512,"a":"ASTORŞARJ KIRCASALİH BELEDİYESİ","m":"ASTOR","o":"ASTOR ENERJİ ANONİM ŞİRKETİ","d":"Cumhuriyet Mahallesi Uzunköprü / EDİRNE","y":41.391938,"x":26.800146,"s":[["DC_CCS",180.0,2]]}
 ]}
