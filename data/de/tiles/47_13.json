@@ -1,4 +1,4 @@
-{"v": 1, "generatedAt": "2026-10-26T10:31:57+00:00", "source": "BNetzA","stations":[
+{"v": 1, "generatedAt": "2026-12-11T19:32:46+00:00", "source": "BNetzA","stations":[
 {"n":1042647,"a":"","m":"","o":"Energielösung GmbH","d":"Königsseer Str. 51, 83471 Berchtesgaden","y":47.62196,"x":13.001911,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1042701,"a":"","m":"","o":"Energielösung GmbH","d":"Bergwerkstraße 7, 83471 Berchtesgaden","y":47.631485,"x":13.007063,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1065361,"a":"","m":"E.ON Drive Infrastructure","o":"E.ON Drive Infrastructure GmbH","d":"Bergwerkstr. 12, 83471 Berchtesgaden","y":47.63142,"x":13.007034,"s":[["DC_CCS",150.0,4]]},

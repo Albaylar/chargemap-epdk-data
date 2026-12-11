@@ -1,5 +1,5 @@
-{"v": 1, "generatedAt": "2026-10-26T10:31:57+00:00", "source": "BNetzA","stations":[
-{"n":1004160,"a":"","m":"","o":"SachsenEnergie AG","d":"Dresdner Str. 3, 01814 Bad Schandau","y":50.918421,"x":14.149496,"s":[["AC_TYPE2",22.0,1],["DC_CCS",50.0,1],["DC_CHADEMO",50.0,1]]},
+{"v": 1, "generatedAt": "2026-12-11T19:32:46+00:00", "source": "BNetzA","stations":[
+{"n":1004160,"a":"","m":"","o":"SachsenEnergie AG","d":"Dresdner Str. 3, 01814 Bad Schandau","y":50.918421,"x":14.149496,"s":[["AC_TYPE2",22.0,1],["DC_CCS",50.0,3],["DC_CHADEMO",50.0,1]]},
 {"n":1004165,"a":"","m":"","o":"SachsenEnergie AG","d":"Elbweg 13, 01824 Kurort Rathen","y":50.956012,"x":14.079159,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1004170,"a":"","m":"","o":"SachsenEnergie AG","d":"Elbufer 5, 01829 Stadt Wehlen","y":50.956385,"x":14.032453,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1004172,"a":"","m":"","o":"SachsenEnergie AG","d":"Bürgerallee 1Y, 02797 Kurort Oybin","y":50.841854,"x":14.744339,"s":[["AC_TYPE2",22.0,2]]},
@@ -58,7 +58,7 @@
 {"n":1112543,"a":"","m":"","o":"WEKA-Wellpappen und Kartonagen GmbH","d":"Schandauer Str. 72, 01855 Sebnitz","y":50.967716,"x":14.254514,"s":[["DC_CCS",50.0,2]]},
 {"n":1113516,"a":"","m":"","o":"Felix Zschoge","d":"Bächelweg 12z, 01814 Bad Schandau","y":50.909488,"x":14.167098,"s":[["AC_TYPE2",22.0,4],["AC_TYPE2_CABLE",22.0,4]]},
 {"n":1114088,"a":"","m":"","o":"Haus und Bau,Energieerzeugung , Einzelunternehmer","d":"Hauptstrasse 114, 02763 Oberseifersdorf","y":50.93634,"x":14.80389,"s":[["AC_SCHUKO",22.0,1],["AC_TYPE2_CABLE",22.0,1]]},
-{"n":1116068,"a":"McD_1718_1A","m":"EWE Go GmbH","o":"EWE Go GmbH","d":"Äußere Weberstr. 83, 02763 Zittau","y":50.898587,"x":14.784927,"s":[["DC_CCS",150.0,2]]},
+{"n":1116068,"a":"013087S01","m":"EWE Go GmbH","o":"EWE Go GmbH","d":"Äußere Weberstr. 83, 02763 Zittau","y":50.898587,"x":14.784927,"s":[["DC_CCS",150.0,2]]},
 {"n":1117332,"a":"Wanderparkplatz Reinhardtsdorf Schöna","m":"Stadtwerke Pirna GmbH","o":"Stadtwerke Pirna GmbH","d":"Waldbadstr. 1, 01814 Reinhardtsdorf","y":50.888015,"x":14.20007,"s":[["AC_TYPE2",11.0,2]]},
 {"n":1121706,"a":"Bahnhof Rathen","m":"Stadtwerke Pirna GmbH","o":"Stadtwerke Pirna GmbH","d":"Elbweg 2, 01824 Kurort Rathen","y":50.956816,"x":14.075728,"s":[["AC_TYPE2",11.0,2]]},
 {"n":1127468,"a":"Feuerwache Rathen","m":"Stadtwerke Pirna GmbH","o":"Stadtwerke Pirna GmbH","d":"Füllhölzelweg 1, 01824 Kurort Rathen","y":50.958364,"x":14.087782,"s":[["AC_TYPE2",11.0,2]]},
@@ -66,8 +66,13 @@
 {"n":1132088,"a":"","m":"","o":"EnBW mobility+ AG und Co.KG","d":"Äußere Weberstr. 89, 02763 Zittau","y":50.8988,"x":14.7809,"s":[["DC_CCS",150.0,4]]},
 {"n":1135463,"a":"Autoservice Leutersdorf GmbH","m":"","o":"Autoservice Leutersdorf GmbH","d":"Sachsenstr. 26, 02794 Leutersdorf","y":50.963157,"x":14.649769,"s":[["AC_TYPE2_CABLE",22.0,1]]},
 {"n":1140840,"a":"","m":"Aral Pulse","o":"BP Europa SE","d":"Lichtenfelser Str. 50, 95326 Kulmbach","y":50.1045,"x":14.078491,"s":[["DC_CCS",300.0,2]]},
-{"n":1145958,"a":"","m":"","o":"SachsenEnergie AG","d":"Reißiger Platz 1U, 01824 Königstein /Sächs. Schw.","y":50.918994,"x":14.075031,"s":[["DC_CCS",50.0,2]]},
+{"n":1145958,"a":"","m":"","o":"SachsenEnergie AG","d":"Reißiger Platz 1U, 01824 Königstein /Sächs. Schw.","y":50.918994,"x":14.075031,"s":[["DC_CCS",50.0,4]]},
 {"n":1150895,"a":"Lessingweg Sebnitz","m":"","o":"Wohnungsgenossenschaft Neustadt/Sachsen eG","d":"Lessingweg 1, 01855 Sebnitz","y":50.966492,"x":14.269313,"s":[["AC_TYPE2",11.0,2]]},
+{"n":1155851,"a":"","m":"","o":"Sebastian Kühnel","d":"Pescheckstr. 1, 02763 Zittau","y":50.89901,"x":14.78796,"s":[["AC_TYPE2",11.0,1]]},
 {"n":1156609,"a":"Autohaus Büchner GmbH","m":"","o":"Autohaus Büchner GmbH","d":"Löbauer Str. 2a, 02763 Eckartsberg","y":50.915,"x":14.48,"s":[["AC_TYPE2_CABLE",22.0,1]]},
-{"n":1156773,"a":"","m":"Wirelane GmbH","o":"Wirelane Public 1 GmbH","d":"Hauptstr. 11, 01814 Reinhardtsdorf","y":50.884658,"x":14.213019,"s":[["AC_TYPE2",11.0,2]]}
+{"n":1156773,"a":"","m":"Wirelane GmbH","o":"Wirelane Public 1 GmbH","d":"Hauptstr. 11, 01814 Reinhardtsdorf","y":50.884658,"x":14.213019,"s":[["AC_TYPE2",11.0,2]]},
+{"n":1160051,"a":"","m":"Wirelane GmbH","o":"Wirelane GmbH","d":"Hochwaldstraße 25, 02763 Zittau","y":50.886807,"x":14.800198,"s":[["DC_CCS",50.0,4]]},
+{"n":1169297,"a":"Parkplatz Sparkassen-Arena Neugersdorf","m":"","o":"SachsenEnergie AG","d":"Friedrich-Ludwig-Jahn-Str. 4, 02727 Ebersbach-Neugersdorf","y":50.974934,"x":14.610805,"s":[["AC_TYPE2",22.0,2]]},
+{"n":1169703,"a":"Seifhennersdorf Parkplatz Nordstraße","m":"","o":"SachsenEnergie AG","d":"Nordstr. 23, 02782 Seifhennersdorf","y":50.935263,"x":14.60831,"s":[["DC_CCS",50.0,2]]},
+{"n":1170939,"a":"Kötter Kühne","m":"Team-Emobility GmbH","o":"Team-Emobility GmbH","d":"An der Bahra 12c, 01816 Bad Gottleuba-Berggießhübel","y":50.867949,"x":14.000785,"s":[["AC_TYPE2",11.0,1]]}
 ]}

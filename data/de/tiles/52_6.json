@@ -1,11 +1,10 @@
-{"v": 1, "generatedAt": "2026-10-26T10:31:57+00:00", "source": "BNetzA","stations":[
+{"v": 1, "generatedAt": "2026-12-11T19:32:46+00:00", "source": "BNetzA","stations":[
 {"n":1002272,"a":"","m":"","o":"nvb smart GmbH","d":"Hauptstraße 24, 49824 Emlichheim","y":52.605968,"x":6.848885,"s":[["AC_SCHUKO",22.0,2],["AC_TYPE2",22.0,2]]},
 {"n":1002273,"a":"","m":"","o":"nvb smart GmbH","d":"Itterbecker Str. 11, 49843 Uelsen","y":52.494571,"x":6.885453,"s":[["AC_SCHUKO",22.0,2],["AC_TYPE2",22.0,2]]},
 {"n":1002284,"a":"","m":"","o":"nvb smart GmbH","d":"Zum Waldbad 6, 49843 Uelsen","y":52.487298,"x":6.884946,"s":[["AC_SCHUKO",22.0,2],["AC_TYPE2",22.0,2]]},
 {"n":1002285,"a":"","m":"","o":"nvb smart GmbH","d":"Lägen Diek 8, 49824 Emlichheim","y":52.604606,"x":6.85409,"s":[["AC_SCHUKO",22.0,2],["AC_TYPE2",22.0,2]]},
 {"n":1002286,"a":"","m":"","o":"nvb smart GmbH","d":"Berliner Str. 54, 49824 Emlichheim","y":52.615905,"x":6.84503,"s":[["AC_SCHUKO",22.0,2],["AC_TYPE2",22.0,2]]},
-{"n":1002304,"a":"","m":"","o":"nvb smart GmbH","d":"Kappenberghof 1, 49843 Uelsen","y":52.495624,"x":6.884972,"s":[["DC_CCS",75.0,2]]},
-{"n":1025860,"a":"","m":"","o":"EnBW mobility+ AG und Co.KG","d":"Adenauerring 4, 48683 Ahaus","y":52.074865,"x":6.996345,"s":[["AC_TYPE2_CABLE",43.0,1],["DC_CCS",50.0,1],["DC_CHADEMO",50.0,1]]},
+{"n":1002304,"a":"","m":"","o":"nvb smart GmbH","d":"Kappenberghof 1, 49843 Uelsen","y":52.495624,"x":6.884972,"s":[["DC_CCS",150.0,2]]},
 {"n":1026650,"a":"","m":"","o":"EnBW mobility+ AG und Co.KG","d":"Düwing Dyk 1, 48683 Ahaus","y":52.06971,"x":6.98699,"s":[["DC_CCS",150.0,2]]},
 {"n":1034250,"a":"nvb High Power Schnellladestation Gemeinde Itterbeck","m":"","o":"nvb smart GmbH","d":"Hauptstr. 11, 49847 Itterbeck","y":52.504083,"x":6.805318,"s":[["DC_CCS",150.0,2]]},
 {"n":1036746,"a":"nvb Ladesäule Gemeinde Wilsum","m":"","o":"nvb smart GmbH","d":"Echtelerstr. 4, 49849 Wilsum","y":52.53992,"x":6.83253,"s":[["AC_SCHUKO",3.7,2],["AC_TYPE2",22.0,2]]},
@@ -34,7 +33,6 @@
 {"n":1066878,"a":"","m":"","o":"Grobmeier GmbH","d":"Im Garbrock 11, 48683 Ahaus","y":52.080467,"x":6.917794,"s":[["AC_TYPE2",22.0,1]]},
 {"n":1066879,"a":"","m":"","o":"Grobmeier GmbH","d":"Im Garbrock 11, 48683 Ahaus","y":52.080544,"x":6.917903,"s":[["AC_TYPE2_CABLE",22.0,2]]},
 {"n":1066881,"a":"","m":"","o":"Grobmeier GmbH","d":"Im Garbrock 11, 48683 Ahaus","y":52.080223,"x":6.917958,"s":[["AC_TYPE2_CABLE",11.0,1]]},
-{"n":1068428,"a":"","m":"","o":"Zahnärzte am Jutequartier","d":"Schaddenhook 65, 48683 Ahaus","y":52.08718,"x":6.97306,"s":[["AC_TYPE2_CABLE",11.0,2]]},
 {"n":1069038,"a":"","m":"ESB Mobility","o":"ESB GmbH Elektromontage und Steuerungsbau","d":"Harmate 12, 48683 Ahaus-Wüllen","y":52.067744,"x":6.962657,"s":[["AC_TYPE2",22.0,4]]},
 {"n":1075128,"a":"","m":"","o":"Christian Böwing","d":"Fockenstegge 0, 48683 Ahaus","y":52.07129,"x":6.966079,"s":[["AC_TYPE2",22.0,4]]},
 {"n":1075129,"a":"","m":"","o":"Christian Böwing","d":"Unterortwick 32a, 48683 Ahaus","y":52.07752,"x":6.98543,"s":[["AC_TYPE2",22.0,1],["DC_CCS",50.0,2]]},
@@ -51,9 +49,7 @@
 {"n":1084356,"a":"Daalmann Mobilheime GmbH","m":"Backcharge","o":"Backcharge GmbH","d":"Robert-Bosch-Str. 8, 49843 Uelsen","y":52.502825,"x":6.871426,"s":[["DC_CCS",90.0,2]]},
 {"n":1084582,"a":"","m":"","o":"Alfred Busch","d":"Kolbestraße 35, 48683 Ahaus","y":52.118246,"x":6.91284,"s":[["AC_TYPE2",11.0,1]]},
 {"n":1085425,"a":"","m":"","o":"Dominic Tenostendarp","d":"Händelstraße 23, 48691 Vreden","y":52.047153,"x":6.814903,"s":[["AC_TYPE2",11.0,1]]},
-{"n":1086391,"a":"","m":"","o":"Jürgen Unkenholt","d":"Miep-Gies-Straße 3, 49824 Emlichheim","y":52.611625,"x":6.861529,"s":[["AC_TYPE2",11.0,1]]},
 {"n":1087255,"a":"","m":"","o":"Pascal Kunze","d":"Sperberweg 8a, 48683 Ahaus","y":52.082624,"x":6.990606,"s":[["AC_TYPE2",11.0,1]]},
-{"n":1087898,"a":"","m":"","o":"Stellermann GmbH","d":"Master Esch 74, 48691 Vreden","y":52.024074,"x":6.821783,"s":[["AC_TYPE2_CABLE",11.0,2]]},
 {"n":1088087,"a":"","m":"","o":"Thomas Nünning","d":"Karl-Arnold-Straße 22, 48691 Vreden","y":52.043957,"x":6.826982,"s":[["AC_TYPE2",11.0,1]]},
 {"n":1088698,"a":"Ladepark Stellermann Vreden 2","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Master Esch 74, 48691 Vreden","y":52.023481,"x":6.822372,"s":[["DC_CCS",400.0,2]]},
 {"n":1088700,"a":"Ladepark Stellermann Vreden1","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Master Esch 74, 48691 Vreden","y":52.02346,"x":6.822505,"s":[["DC_CCS",400.0,2]]},
@@ -85,11 +81,14 @@
 {"n":1152916,"a":"Autohaus Elbers 2 Stadtlohn","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Mühlenstr. 100, 48703 Stadtlohn","y":52.003294,"x":6.914911,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1152917,"a":"Autohaus Elbers 1 Stadtlohn","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Mühlenstr. 100, 48703 Stadtlohn","y":52.00328,"x":6.91524,"s":[["DC_CCS",120.0,2]]},
 {"n":1155800,"a":"","m":"","o":"nvb smart GmbH","d":"Mühlenstr. 68, 49824 Emlichheim","y":52.616803,"x":6.856585,"s":[["DC_CCS",50.0,2]]},
+{"n":1157751,"a":"","m":"Wirelane GmbH","o":"Wirelane Public 1 GmbH","d":"Berliner Str 9, 49828 Neuenhaus","y":52.493596,"x":6.959996,"s":[["DC_CCS",50.0,2]]},
 {"n":1157760,"a":"","m":"Wirelane GmbH","o":"Wirelane Public 1 GmbH","d":"Burgstraße 2, 49828 Neuenhaus","y":52.497194,"x":6.964583,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1157771,"a":"","m":"Wirelane GmbH","o":"Wirelane Public 1 GmbH","d":"Im Mühlenpark 2, 49828 Neuenhaus","y":52.517668,"x":6.994423,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1159487,"a":"Karl Arnold 1","m":"","o":"Werner Lentfort","d":"Karl-Arnold-Str. 19, 48691 Vreden","y":52.044566,"x":6.826583,"s":[["AC_TYPE2",11.0,1],["AC_TYPE2_CABLE",11.0,1]]},
 {"n":1159996,"a":"","m":"Westenergie Metering GmbH","o":"Westenergie Metering GmbH","d":"Hauptstr. 48, 49828 Neuenhaus","y":52.497762,"x":6.966822,"s":[["AC_TYPE2",22.0,2]]},
 {"n":1160181,"a":"AHO","m":"AHO","o":"Autohaus Ottenstein GmbH","d":"Im Garbrock 17, 48683 Ahaus","y":52.079312,"x":6.920143,"s":[["AC_TYPE2",11.0,1]]},
 {"n":1162764,"a":"T184_IT1_2424_040","m":"","o":"Vattenfall Smarter Living GmbH","d":"Itterbecker Str. 43, 49843 Uelsen","y":52.4937,"x":6.8798,"s":[["DC_CCS",90.0,2]]},
-{"n":1166178,"a":"Hallenbad Vreden","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Ottensteiner Str. 64, 48691 Vreden","y":52.04092,"x":6.844701,"s":[["AC_TYPE2",22.0,2]]}
+{"n":1166178,"a":"Hallenbad Vreden","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Ottensteiner Str. 64, 48691 Vreden","y":52.04092,"x":6.844701,"s":[["AC_TYPE2",22.0,2]]},
+{"n":1170638,"a":"Temmink GmbH 1 Vreden","m":"Cut! Energy GmbH","o":"Cut! Energy GmbH","d":"Ammeloe 89, 48691 Vreden","y":52.074129,"x":6.784126,"s":[["DC_CCS",400.0,2]]},
+{"n":1171489,"a":"Wohnmobilstellplatz Laar","m":"","o":"nvb smart GmbH","d":"Hauptstr. 47z, 49824 Laar","y":52.613279,"x":6.743208,"s":[["AC_TYPE2",22.0,2]]}
 ]}
