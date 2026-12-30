@@ -1,4 +1,4 @@
-{"v": 1, "generatedAt": "2026-12-29T10:56:52+00:00", "source": "EPDK","stations":[
+{"v": 1, "generatedAt": "2026-12-30T10:43:34+00:00", "source": "EPDK","stations":[
 {"n":8,"a":"TŞOF Sivrihisar DC","m":"zes","o":"ELECTRİP ENERJİ TİCARET ANONİM ŞİRKETİ","d":"Kurşunlu Mahallesi Ankara-eskişehir Yolu 134. Km Sivrihisar / ESKİŞEHİR","y":39.437496,"x":31.559413,"s":[["DC_CCS",180.0,4],["DC_CCS",720.0,8]]},
 {"n":9,"a":"BÜYÜKAĞA PETROL","m":"ovolt","o":"OVOLT ŞARJ TEKNOLOJİLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Camikebir Mahallesi Atatürk Caddesi No:56 Kaymaklı Kasabası Merkez / NEVŞEHİR","y":38.463832,"x":34.751584,"s":[["AC_TYPE2",22.0,1]]},
 {"n":12,"a":"Akbatı AVM, Esenyurt","m":"eşarj","o":"EŞARJ ELEKTRİKLİ ARAÇLAR ŞARJ SİSTEMLERİ ANONİM ŞİRKETİ","d":"Sanayi Mahallesi 1655 Sokağı No:6 Esenyurt / İSTANBUL","y":41.055676,"x":28.667032,"s":[["AC_TYPE2",22.0,3],["DC_CCS",120.0,6],["DC_CCS",50.0,1],["DC_CHADEMO",50.0,1]]},
@@ -2016,7 +2016,6 @@
 {"n":4297,"a":"Emaar AVM","m":"5 şarj","o":"BORENCO ŞARJ TEKNOLOJİ YATIRIMLARI TİCARET ANONİM ŞİRKETİ","d":"Ünalan Mahallesi Libadiye Caddesi No:82F/1 Üsküdar / İSTANBUL","y":41.002661,"x":29.070726,"s":[["DC_CCS",120.0,6]]},
 {"n":4298,"a":"PO Tuzla (Teknomak)","m":"5 şarj","o":"BORENCO ŞARJ TEKNOLOJİ YATIRIMLARI TİCARET ANONİM ŞİRKETİ","d":"Tepeören Mahallesi İstanbul Park Sokağı No:36 Tuzla / İSTANBUL","y":40.942752,"x":29.373441,"s":[["DC_CCS",180.0,2]]},
 {"n":4304,"a":"REAL HOUSE OTEL","m":"MYCHARGE","o":"MANAS İPLİK SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Argıncık Mahallesi No:315 Kocasinan / KAYSERİ","y":38.74371,"x":35.52404,"s":[["AC_TYPE2",22.0,1]]},
-{"n":4305,"a":"KARTAL HALI SAHA SOSYAL TESİSLERİ","m":"MYCHARGE","o":"MANAS İPLİK SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Gültepe Mahallesi Yapı Sanat Okulu Sokağı No:10/A Melikgazi / KAYSERİ","y":38.71238,"x":35.50249,"s":[["DC_CCS",90.0,2]]},
 {"n":4306,"a":"Arcona / Nüzhet Otel","m":"AARCONA","o":"ARCONA TEKNOLOJİ ANONİM ŞİRKETİ","d":"Sahabiye Mahallesi No:128 Kocasinan / KAYSERİ","y":38.731,"x":35.485,"s":[["AC_TYPE2",22.0,1]]},
 {"n":4307,"a":"Arcona / Hisar Pastanesi","m":"AARCONA","o":"ARCONA TEKNOLOJİ ANONİM ŞİRKETİ","d":"Bahçelievler Mahallesi Mevlana Caddesi No:13/E Talas / KAYSERİ","y":38.7033,"x":35.4806,"s":[["AC_TYPE2",22.0,1]]},
 {"n":4308,"a":"Arcona / KAYSERİ SERBEST BÖLGE","m":"AARCONA","o":"ARCONA TEKNOLOJİ ANONİM ŞİRKETİ","d":"Ambar Serbest Bölge Mahallesi 17. Caddesi No:1/2 Melikgazi / KAYSERİ","y":38.74443,"x":35.327211,"s":[["AC_TYPE2",22.0,2],["DC_CCS",60.0,2]]},
@@ -7593,8 +7592,6 @@
 {"n":14548,"a":"ÖNİZŞARJ ÖNİZ GÖKSU KONUTLARI","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Susuz Mahallesi Sancak Sokağı No:11 Yenimahalle / ANKARA","y":40.007673,"x":32.651589,"s":[["AC_TYPE2",16.72,1]]},
 {"n":14549,"a":"ÖNİZŞARJ ARMONİ LİFE SİTESİ A BLOK","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Ata Mahallesi 3498 Sokağı No:7/A Yenimahalle / ANKARA","y":40.007857,"x":32.61402,"s":[["AC_TYPE2",19.0,1]]},
 {"n":14550,"a":"ÖNİZŞARJ ARMONİ LİFE SİTESİ B BLOK","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Ata Mahallesi 3498 Sokağı No:7/B Yenimahalle / ANKARA","y":40.00773,"x":32.613935,"s":[["AC_TYPE2",16.0,1]]},
-{"n":14551,"a":"ÖNİZŞARJ PARK MİRA EVLERİ B BLOK","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Kardelen Mahallesi 2071 Sokağı No:2/B Yenimahalle / ANKARA","y":39.984566,"x":32.698242,"s":[["AC_TYPE2",22.0,1]]},
-{"n":14552,"a":"ÖNİZŞARJ PARK MİRA EVLERİ A BLOK","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Kardelen Mahallesi 2071 Sokağı No:2/A Yenimahalle / ANKARA","y":39.984554,"x":32.698274,"s":[["AC_TYPE2",19.0,1]]},
 {"n":14553,"a":"ÖNİZŞARJ KALEDİBİ OTOPARK","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Kale Mahallesi Hacı Bayram Sokağı No:35 Altındağ / ANKARA","y":39.942725,"x":32.862839,"s":[["AC_TYPE2",14.5,1]]},
 {"n":14554,"a":"ÖNİZŞARJ ÖNİZ KALE","m":"önizşarj","o":"ASM DEKORASYON MOBİLYA  GRANİT MERMER İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ","d":"Yenibağlıca Mahallesi 2243 Sokağı No:2 Etimesgut / ANKARA","y":39.916639,"x":32.653316,"s":[["DC_CCS",180.0,1],["DC_CCS",200.0,4]]},
 {"n":14556,"a":"Shell Erzene","m":"Trugo","o":"TRUGO AKILLI ŞARJ ÇÖZÜMLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ","d":"Erzene Mahallesi İstanbul Caddesi Bornova / İZMİR","y":38.482437,"x":27.242814,"s":[["DC_CCS",180.0,4]]},
@@ -10611,7 +10608,6 @@
 {"n":19820,"a":"İskitler Döner Eskişehir Yolu","m":"NEVA ŞARJ","o":"NEVA İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ","d":"Erler Mahallesi Seymenler Parkı Önü Park Fırın Yanı Etimesgut / ANKARA","y":39.8819,"x":32.6587,"s":[["DC_CCS",120.0,2]]},
 {"n":19828,"a":"GAMADOR BRAVO DC","m":"EPSIS","o":"FORM ELEKTRİK İNŞAAT MÜHENDİSLİK ANONİM ŞİRKETİ","d":"Ovacık Mahallesi No:88C Keçiören / ANKARA","y":40.014703,"x":32.827966,"s":[["DC_CCS",80.0,2]]},
 {"n":19835,"a":"TÜRKELİ PETROL OFİSİ","m":"CTG ELEKTRİK ANONİM ŞİRKETİ","o":"CTG ELEKTRİK ANONİM ŞİRKETİ","d":"Tümerkan Mahallesi Recep Tayyip Erdoğan Caddesi No:21 /1 Türkeli / SİNOP","y":41.945,"x":34.3332,"s":[["AC_TYPE2",22.0,1]]},
-{"n":19838,"a":"ARSLANLAR ELEKTRİK","m":"VOLTRUN","o":"VOLTRUN ENERJİ ANONİM ŞİRKETİ","d":"Hadımköy Mahallesi Turgut Reis Caddesi No:29/3 Arnavutköy / İSTANBUL","y":41.14938,"x":28.6387,"s":[["DC_CCS",200.0,2]]},
 {"n":19848,"a":"Navona Otel","m":"AUTOVOLT","o":"AUTOVOLT ENERJİ TEKNOLOJİ SİSTEMLERİ İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ","d":"Dumlupınar Mahallesi Gazi Mustafa Kemal Caddesi No:437 Yenişehir / MERSİN","y":36.7795,"x":34.5835,"s":[["DC_CCS",180.0,2]]},
 {"n":19852,"a":"As Outlet","m":"wat mobilite","o":"WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ","d":"Demirtaş Dumlupınar Mahallesi No:475 9.km Osmangazi / BURSA","y":40.256951,"x":29.06203,"s":[["DC_CCS",180.0,2]]},
 {"n":19853,"a":"Opet Acente Muratpaşa","m":"wat mobilite","o":"WAT MOBİLİTE ÇÖZÜMLERİ TEKNOLOJİ VE TİCARET ANONİM ŞİRKETİ","d":"Etiler, Mahallesi Emrah Caddesi 852. Sokağı No:2 Muratpaşa / ANTALYA","y":36.900275,"x":30.706775,"s":[["DC_CCS",159.0,2]]},
@@ -13341,5 +13337,6 @@
 {"n":24822,"a":"Crystal Kaymaklı","m":"tunçmatik","o":"TUNÇMATİK ŞARJ TEKNOLOJİLERİ ANONİM ŞİRKETİ","d":"Herikli Mahallesi Belediye Caddesi Bekirağa Sokağı No:114 Kaymaklı Merkez / NEVŞEHİR","y":38.463207,"x":34.749685,"s":[["AC_TYPE2",22.0,2]]},
 {"n":24823,"a":"Sultanbeyli Devlet Hastanesi-2","m":"Q Charge","o":"META MOBİLİTE ENERJİ ANONİM ŞİRKETİ","d":"Battalgazi Mahallesi Paşaköy Sokağı No:56/1 Sultanbeyli / İSTANBUL","y":40.98638,"x":29.28288,"s":[["DC_CCS",120.0,4]]},
 {"n":24825,"a":"Adana - Sarıçam - Doğal Yeşil Fırın","m":"VOLTGO","o":"VOLTGO ŞARJ HİZMETLERİ ANONİM ŞİRKETİ","d":"Gültepe Mahallesi Elif Su Uludağ Caddesi No:178A Sarıçam / ADANA","y":37.046141,"x":35.393632,"s":[["DC_CCS",120.0,2],["DC_CCS",40.0,1]]},
-{"n":24827,"a":"EGENAR AKARYAKIT","m":"TORA","o":"TORA TEKNİK HİZMETLER İŞLETME ANONİM ŞİRKETİ","d":"Düzce Mahallesi İzmir Caddesi No:188 Seferihisar / İZMİR","y":38.223642,"x":26.828084,"s":[["DC_CCS",180.0,2]]}
+{"n":24827,"a":"EGENAR AKARYAKIT","m":"TORA","o":"TORA TEKNİK HİZMETLER İŞLETME ANONİM ŞİRKETİ","d":"Düzce Mahallesi İzmir Caddesi No:188 Seferihisar / İZMİR","y":38.223642,"x":26.828084,"s":[["DC_CCS",180.0,2]]},
+{"n":24845,"a":"Forum Bornova Evleri","m":"otoWATT","o":"AYDEM PLUS ENERJİ ÇÖZÜMLERİ TİCARET ANONİM ŞİRKETİ","d":"Yeşilova Mahallesi 4032/6 Sokağı Bornova / İZMİR","y":38.442911,"x":27.20498,"s":[["DC_CCS",40.0,2]]}
 ]}
